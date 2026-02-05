@@ -1,0 +1,18 @@
+
+html,
+body {
+    
+    box-sizing: border-box;
+    background-color: rgb(103, 184, 255);
+
+
+}
+
+
+hr {
+  border: 2rem;
+  border-radius: 30px ;
+  height: 8px;
+  background-color: aliceblue;
+  margin: 20px 0;
+}
